@@ -1,5 +1,5 @@
 
-# # function overloading  : varialbe length argument 
+# function overloading  : using varialbe length argument 
 
 def add(*a):
     result=0
