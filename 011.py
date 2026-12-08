@@ -6,3 +6,21 @@ WAP to create class name as MaxFinder with a following functions
 
 """
 
+class MaxFinder:
+    def setValue(self,list):
+        self.list=list
+    def getMax(self):
+        max=self.list[0]
+        for ele in self.list:
+            if max<ele:
+                max=ele
+        return max
+    
+maxFinder = MaxFinder()
+maxFinder.setValue([10,5,100,20,30,40])
+print(maxFinder.getMax())
+
+"""
+100
+"""
+
