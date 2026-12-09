@@ -4,7 +4,6 @@ WAP to create class name as Search with two functions
 def setValue(self,list): this function accept list as parameter 
 def search(self,value): this function can search value in list and if value found in list collection return its index otherwise return -1
 
-
 """
 
 class Search:
