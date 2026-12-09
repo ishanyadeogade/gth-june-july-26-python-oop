@@ -10,14 +10,24 @@ class Employee:
     
 e1 = Employee()
 e1.set_emp_details(1,"Ajay",30000)
-e1.company="google"
-e1.show_emp_details(1)
 
 e2 = Employee()
 e2.set_emp_details(1,"Akshay",40000)
+
+print("before update")
+e1.show_emp_details(1)
+e2.show_emp_details(2)
+
+e1.company="google"  # updating static variable using instance
+print("after update")
+e1.show_emp_details(1)
 e2.show_emp_details(2)
 
 """
+before update
+1 1 Ajay Gsoft Solutions
+2 1 Akshay Gsoft Solutions
+after update
 1 1 Ajay google
 2 1 Akshay Gsoft Solutions
 """
