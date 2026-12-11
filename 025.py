@@ -16,22 +16,31 @@ Note: declare name,id and salary as private variables
 
 class Employee: 
     def set_id(self,id):
-        self.__id=id
+        if id<1:
+            print("invalid id")
+        else:
+            self.__id=id
     def get_id(self):
         return self.__id;
     def set_name(self,name):
-        self.__name=name
+        if name=="":
+            print("Invalid name")
+        else :
+            self.__name=name
     def get_name(self):
         return self.__name
     def set_sal(self,sal):
-        self.__sal=sal
+        if sal<1:
+            print("invalid salary")
+        else:
+            self.__sal=sal
     def get_sal(self):
         return self.__sal
         
 emp1 = Employee()
 emp1.set_id(1)
 emp1.set_name("Ishanya")
-emp1.set_sal(40000)
+emp1.set_sal(-40000)
 
 print(emp1.get_id(),emp1.get_name(),emp1.get_sal())
 
